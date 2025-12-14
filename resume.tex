@@ -1,0 +1,138 @@
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+
+% Page formatting
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+% Section Formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand{\labelitemii}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+
+%----------HEADING-----------------
+\begin{center}
+    \textbf{\Huge \scshape Joshua Chen} \\ \vspace{1pt}
+    210 S 4th Street, 2-712-B \\
+    \href{mailto:jhchen6@illinois.edu}{jhchen6@illinois.edu} $|$ 773-999-3628
+\end{center}
+
+
+%-----------EDUCATION-----------------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {University of Illinois at Urbana-Champaign}{Champaign, IL}
+      {Bachelor of Science, Computer Science + Bioengineering; GPA: 3.97}{Expected May 2028}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------------
+\section{Work Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Humana}{Remote}
+      {IT Intern}{May 2025 -- Present}
+      \resumeItemListStart
+
+        \resumeItem{Developed \textbf{Databricks} dashboard for monitoring cloud resource usage.}
+        \resumeItem{Utilized \textbf{REST APIs} to communicate with \textbf{Azure} cloud services.}
+        \resumeItem{Stored and manipulated data on \textbf{Databricks} using \textbf{Databricks SQL}.}
+        \resumeItem{Automated data collection and dashboard deployment using \textbf{Github Actions CI/CD}.}
+        \resumeItem{Created automatic Outlook notification system using \textbf{Jinja} for email templating.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------STUDENT ORGANIZATIONS-----------------
+\section{Student Organizations}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {iRobotics}{UIUC Campus}
+      {Director of Autonomous Vehicles}{May 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Leading two competition teams to compete in national and international competitions.}
+        \resumeItem{Hosting the international Pacbot competition between universities where we are the reigning champion.}
+        \resumeItem{Handling logistics, funding, recruiting, and fundraising for both competitions.}
+        \resumeItem{Coaching the captains to better inspire and motivate their team members.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {iRobotics (Micromouse Competition Team)}{UIUC Campus}
+      {Captain}{September 2024 -- May 2025}
+      \resumeItemListStart
+        \resumeItem{Creating custom maze solving robots to compete in the \textbf{National Robotics Challenge}.}
+        \resumeItem{Managing all organizational operations, communications, budgeting, and planning.}
+        \resumeItem{Organized workshops to teach skills like \textbf{Python}, \textbf{robotic control}, and \textbf{circuit design}.}
+        \resumeItem{Assigning and managing subteam leaders for software, electrical, and mechanical.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: C++, Java, Python, SQL, Jinja} \\
+     \textbf{Libraries/Frameworks}{: Flask, Databricks, Azure, Github CI/CD, REST, Agile, Linux}
+    }}
+ \end{itemize}
+
+\end{document}
