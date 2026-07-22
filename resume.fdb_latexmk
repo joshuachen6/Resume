@@ -1,6 +1,6 @@
 # Fdb version 4
-["pdflatex"] 1765414994.26303 "/home/jchen/Documents/Resume/resume.tex" "resume.pdf" "resume" 1765414994.8584 0
-  "/home/jchen/Documents/Resume/resume.tex" 1765414463.2643 4677 c2bd9d0ac75473fbde40ecb224ce2959 ""
+["pdflatex"] 1770446875.25203 "/home/jchen/Documents/Resume/resume.tex" "resume.pdf" "resume" 1770446875.86736 0
+  "/home/jchen/Documents/Resume/resume.tex" 1770446867.56 4931 728131a1e0243776078b5e101fee6610 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm" 1136768653 1328 c834bbb027764024c09d3d2bf908b5f0 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm" 1136768653 1324 c910af8c371558dc20f2d7822f66fe64 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmcsc10.tfm" 1136768653 1300 63a6111ee6274895728663cf4b4e7e81 ""
@@ -83,9 +83,9 @@
   "/usr/share/texlive/texmf-dist/web2c/texmf.cnf" 1764115200 40900 887e0dc8cac988a9e9c574af364cf837 ""
   "/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map" 1765414913.12458 293079 eb34fef57086acb79b142616bb11dc70 ""
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1765414904 6447590 c9ec13c24999b738edac549a07b0e220 ""
-  "resume.aux" 1765414994.76967 1083 5c46c8f5b71013f9409dff6795528dd3 "pdflatex"
-  "resume.out" 1765414994.77067 486 ea45ec2c3f7655fd22f63bb1bbdd046c "pdflatex"
-  "resume.tex" 1765414463.2643 4677 c2bd9d0ac75473fbde40ecb224ce2959 ""
+  "resume.aux" 1770446875.77314 1083 5c46c8f5b71013f9409dff6795528dd3 "pdflatex"
+  "resume.out" 1770446875.77514 486 ea45ec2c3f7655fd22f63bb1bbdd046c "pdflatex"
+  "resume.tex" 1770446867.56 4931 728131a1e0243776078b5e101fee6610 ""
   (generated)
   "resume.aux"
   "resume.log"

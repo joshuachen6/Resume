@@ -66,8 +66,7 @@
 %----------HEADING-----------------
 \begin{center}
     \textbf{\Huge \scshape Joshua Chen} \\ \vspace{1pt}
-    210 S 4th Street, 2-712-B \\
-    \href{mailto:jhchen6@illinois.edu}{jhchen6@illinois.edu} $|$ 773-999-3628
+    \href{mailto:jhchen6@illinois.edu}{jhchen6@illinois.edu} $|$ 773-999-3628 $|$ \href{https://me.jcsoftware.org}{me.jcsoftware.org} $|$ \href{https://github.com/joshuachen6}{github.com/joshuachen6} $|$ \href{https://www.linkedin.com/in/joshua-chen-b457aa331/}{linkedin.com/in/joshua-chen}
 \end{center}
 
 
@@ -76,8 +75,21 @@
   \resumeSubHeadingListStart
     \resumeSubheading
       {University of Illinois at Urbana-Champaign}{Champaign, IL}
-      {Bachelor of Science, Computer Science + Bioengineering; GPA: 3.97}{Expected May 2028}
+      {Bachelor of Science, Computer Science + Bioengineering; GPA: 3.96}{Expected May 2028}
+      \resumeItemListStart
+        \resumeItem{\textbf{Relevant Coursework:} Data Structures, Computer Systems, Database Systems, Algorithms and Models of Computation, Software Engineering}
+      \resumeItemListEnd
   \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Programming Languages}{: C++, Java, Python, SQL, Lua, Jinja} \\
+     \textbf{Libraries/Frameworks}{: Flask, Databricks, Azure, Github CI/CD, REST, TBB, ImGui, SFML, Eigen, LibTorch, Agile, Linux, Vim}
+    }}
+ \end{itemize}
 
 
 %-----------EXPERIENCE-----------------
@@ -85,15 +97,51 @@
   \resumeSubHeadingListStart
 
     \resumeSubheading
-      {Humana}{Remote}
-      {IT Intern}{May 2025 -- Present}
+      {UIUC Biosensors}{Champaign, IL}
+      {Software Engineer}{October 2024 -- Present}
+      \resumeItemListStart
+        \resumeItem{Developed bioinspired cameras in Prof. Gruev's Biosensors Lab for cancer surgery visualization.}
+        \resumeItem{Built an event-based splitter processing \textbf{hundreds of thousands of events/sec} for a US Navy-affiliated imaging project, reconstructing camera data into fading frames using fast parallel compute with an \textbf{ImGui} interface.}
+        \resumeItem{Wrote \textbf{Verilog} firmware to add IMU support to a custom camera PCB and display its output.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Humana}{Remote $\rightarrow$ Louisville, KY}
+      {Platform Engineer Intern}{May 2025 -- Present (Part-Time School Year)}
       \resumeItemListStart
 
-        \resumeItem{Developed \textbf{Databricks} dashboard for monitoring cloud resource usage.}
-        \resumeItem{Utilized \textbf{REST APIs} to communicate with \textbf{Azure} cloud services.}
-        \resumeItem{Stored and manipulated data on \textbf{Databricks} using \textbf{Databricks SQL}.}
-        \resumeItem{Automated data collection and dashboard deployment using \textbf{Github Actions CI/CD}.}
-        \resumeItem{Created automatic Outlook notification system using \textbf{Jinja} for email templating.}
+        \resumeItem{Developed \textbf{Databricks} dashboards for monitoring cloud resource usage and viewing customer consent and preferences, using \textbf{REST APIs}/\textbf{Azure} and \textbf{Databricks SQL} for data integration and storage.}
+        \resumeItem{Automated data collection, dashboard deployment, and Outlook notifications with \textbf{Github Actions CI/CD} and \textbf{Jinja}, cutting deployment time by \textbf{hours}.}
+        \resumeItem{Built a personal \textbf{LLM} coding agent that generated \textbf{80\%} of the code for large programs.}
+        \resumeItem{Developed an automatic \textbf{CVE} resolver for \textbf{Gradle} and \textbf{npm} projects that scans for vulnerabilities and remediates them by updating affected packages, cutting manual remediation work by \textbf{50\%}.}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------------
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Prism Engine}{\href{https://github.com/joshuachen6/NewRayCast}{GitHub}}
+      {\textit{C++23, SFML, Lua}}{}
+      \resumeItemListStart
+        \resumeItem{Built a modular ray-casting game engine with custom physics, geometric collision detection, and Lua-based entity scripting.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Bitboard Chess Engine}{\href{https://github.com/joshuachen6/ChessCpp}{GitHub}}
+      {\textit{C++, SFML, ImGui}}{}
+      \resumeItemListStart
+        \resumeItem{Developed a bitboard-based chess engine using minimax with alpha-beta pruning and parallel search via \textbf{TBB}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Motion Planning Toolkit}{\href{https://github.com/joshuachen6/RoboOpSuite}{GitHub}}
+      {\textit{C++20, Eigen, ImGui}}{}
+      \resumeItemListStart
+        \resumeItem{Built a robotics toolkit with quintic spline path planning, motion profiling, and PID control, plus a real-time trajectory visualizer.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
@@ -105,34 +153,20 @@
 
     \resumeSubheading
       {iRobotics}{UIUC Campus}
-      {Director of Autonomous Vehicles}{May 2025 -- Present}
+      {Director of Autonomous Vehicles}{May 2025 -- May 2026}
       \resumeItemListStart
-        \resumeItem{Leading two competition teams to compete in national and international competitions.}
-        \resumeItem{Hosting the international Pacbot competition between universities where we are the reigning champion.}
-        \resumeItem{Handling logistics, funding, recruiting, and fundraising for both competitions.}
-        \resumeItem{Coaching the captains to better inspire and motivate their team members.}
+        \resumeItem{Led two competition teams to compete in national and international competitions.}
+        \resumeItem{Hosted the international Pacbot competition, placing \textbf{top 5} against top universities.}
       \resumeItemListEnd
 
     \resumeSubheading
       {iRobotics (Micromouse Competition Team)}{UIUC Campus}
       {Captain}{September 2024 -- May 2025}
       \resumeItemListStart
-        \resumeItem{Creating custom maze solving robots to compete in the \textbf{National Robotics Challenge}.}
-        \resumeItem{Managing all organizational operations, communications, budgeting, and planning.}
-        \resumeItem{Organized workshops to teach skills like \textbf{Python}, \textbf{robotic control}, and \textbf{circuit design}.}
-        \resumeItem{Assigning and managing subteam leaders for software, electrical, and mechanical.}
+        \resumeItem{Created custom maze solving robots to compete in the National Robotics Challenge, placing \textbf{top 10}.}
+        \resumeItem{Organized workshops to teach skills like \textbf{Python}, robotic control, and circuit design.}
       \resumeItemListEnd
 
   \resumeSubHeadingListEnd
-
-
-%-----------TECHNICAL SKILLS-----------------
-\section{Technical Skills}
- \begin{itemize}[leftmargin=0.15in, label={}]
-    \small{\item{
-     \textbf{Programming Languages}{: C++, Java, Python, SQL, Jinja} \\
-     \textbf{Libraries/Frameworks}{: Flask, Databricks, Azure, Github CI/CD, REST, Agile, Linux}
-    }}
- \end{itemize}
 
 \end{document}
